@@ -1,0 +1,12 @@
+{
+  "slug": "augusta-audit",
+  "nodeId": "augusta-audit",
+  "title": "Augusta spending audit",
+  "shortLabel": "Augusta audit",
+  "question": "Where does Augusta's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-augusta-audit",
+  "benchmarkToolsSha": null
+}
